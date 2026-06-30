@@ -1,0 +1,11 @@
+{
+  "name": "aloha-hvac-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Concept landing page for a Hawaiʻi HVAC/R training school.",
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && cp index.html styles.css script.js dist/",
+    "start": "python3 -m http.server 5173",
+    "test": "npm run build && test -f dist/index.html"
+  }
+}
